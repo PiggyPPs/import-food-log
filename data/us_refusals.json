@@ -1,5 +1,37 @@
 [
  {
+  "id": "FY1-4109870-4/440002/1",
+  "date": "2026-11-20",
+  "month": "2026-11",
+  "product": "RADISH (ROOT & TUBER VEGETABLE)",
+  "industry": "Vegetables and Vegetable Products",
+  "industry_ja": "野菜加工品",
+  "codes": [
+   "274"
+  ],
+  "kinds": [
+   "ラベル・表示"
+  ],
+  "safety": false,
+  "sampled": false
+ },
+ {
+  "id": "235-1774467-0/750002/1",
+  "date": "2026-11-20",
+  "month": "2026-11",
+  "product": "CRAB",
+  "industry": "Fishery/Seafood Products",
+  "industry_ja": "魚介類",
+  "codes": [
+   "2580"
+  ],
+  "kinds": [
+   "製造・衛生管理の基準"
+  ],
+  "safety": false,
+  "sampled": false
+ },
+ {
   "id": "NUV-4087699-0/380002/1",
   "date": "2026-11-19",
   "month": "2026-11",
