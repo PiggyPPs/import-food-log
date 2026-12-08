@@ -1,5 +1,21 @@
 [
  {
+  "id": "417-0417954-2/110002/1",
+  "date": "2026-12-01",
+  "month": "2026-12",
+  "product": "MACKEREL (ALL EXCEPT SCOMBEROMORUS SP, EG SPANISH OR KING SEE '22')",
+  "industry": "Fishery/Seafood Products",
+  "industry_ja": "魚介類",
+  "codes": [
+   "2580"
+  ],
+  "kinds": [
+   "製造・衛生管理の基準"
+  ],
+  "safety": false,
+  "sampled": false
+ },
+ {
   "id": "FY1-4109870-4/440002/1",
   "date": "2026-11-20",
   "month": "2026-11",
