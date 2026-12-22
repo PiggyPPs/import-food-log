@@ -1,5 +1,21 @@
 [
  {
+  "id": "235-1775822-5/1220002/1",
+  "date": "2026-12-15",
+  "month": "2026-12",
+  "product": "CRAB",
+  "industry": "Fishery/Seafood Products",
+  "industry_ja": "魚介類",
+  "codes": [
+   "2580"
+  ],
+  "kinds": [
+   "製造・衛生管理の基準"
+  ],
+  "safety": false,
+  "sampled": false
+ },
+ {
   "id": "417-0417954-2/110002/1",
   "date": "2026-12-01",
   "month": "2026-12",
