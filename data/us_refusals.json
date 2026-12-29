@@ -1,5 +1,23 @@
 [
  {
+  "id": "9XL-0117724-8/1080002/1",
+  "date": "2026-12-17",
+  "month": "2026-12",
+  "product": "GINGER ROOT (ROOT & TUBER VEGETABLE)",
+  "industry": "Vegetables and Vegetable Products",
+  "industry_ja": "野菜加工品",
+  "codes": [
+   "11",
+   "274"
+  ],
+  "kinds": [
+   "添加物・着色料",
+   "ラベル・表示"
+  ],
+  "safety": true,
+  "sampled": false
+ },
+ {
   "id": "235-1775822-5/1220002/1",
   "date": "2026-12-15",
   "month": "2026-12",
